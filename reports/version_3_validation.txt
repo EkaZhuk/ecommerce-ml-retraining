@@ -1,0 +1,24 @@
+CANDIDATE VALIDATION REPORT
+
+Candidate file: version_3.pkl
+SHA256: 0f2590faed2fa3ceab6296d417174870450f0df9674fa9f4e3e66e1d8b017a25
+Model integrity: PASSED
+Evaluation dataset: validation.csv
+Dataset SHA256: 916cd015fac9cde480995144c01d5ef743a6cb524513448b75d3b8f8da462cf4
+Dataset integrity: PASSED
+Quality Gate decision: NOT EVALUATED
+Independent comparison: NOT PERFORMED
+Registration approval: NOT GRANTED
+
+Validation rows: 2441
+
+Model: Version 3
+Accuracy: 0.888570
+Precision: 0.635236
+Recall: 0.671916
+F1-score: 0.653061
+ROC-AUC: 0.904161
+
+Confusion matrix:
+[[1913  147]
+ [ 125  256]]

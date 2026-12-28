@@ -1,0 +1,17 @@
+MODEL VERSION COMPARISON
+
+Test rows: 2441
+
+    Model  Accuracy  Precision   Recall  F1-score  ROC-AUC
+Version 1  0.895535    0.65602 0.698953  0.676806 0.933032
+Version 2  0.895535    0.65602 0.698953  0.676806 0.933032
+
+Version 1 confusion matrix:
+[[1919  140]
+ [ 115  267]]
+
+Version 2 confusion matrix:
+[[1919  140]
+ [ 115  267]]
+
+Best model by ROC-AUC: Tie

@@ -1,0 +1,30 @@
+{
+    "candidate_version": 3,
+    "candidate_file": "version_3.pkl",
+    "candidate_sha256": "0f2590faed2fa3ceab6296d417174870450f0df9674fa9f4e3e66e1d8b017a25",
+    "model_integrity": "PASSED",
+    "evaluation_dataset": "validation.csv",
+    "evaluation_dataset_sha256": "916cd015fac9cde480995144c01d5ef743a6cb524513448b75d3b8f8da462cf4",
+    "dataset_integrity": "PASSED",
+    "evaluation_rows": 2441,
+    "metrics": {
+        "Accuracy": 0.8885702580909464,
+        "Precision": 0.6352357320099256,
+        "Recall": 0.6719160104986877,
+        "F1-score": 0.6530612244897959,
+        "ROC-AUC": 0.9041612516881992
+    },
+    "confusion_matrix": [
+        [
+            1913,
+            147
+        ],
+        [
+            125,
+            256
+        ]
+    ],
+    "quality_gate_decision": "NOT_EVALUATED",
+    "independent_comparison": false,
+    "registration_approved": false
+}

@@ -1,0 +1,2 @@
+experiment_id,ab_testing_enabled,ab_group,model_version,model_stage,total_predictions,positive_predictions,negative_predictions,positive_prediction_rate,average_probability,average_latency_ms,median_latency_ms,p95_latency_ms,min_latency_ms,max_latency_ms
+production_only,False,A,1,Production,1,1,0,1.0,0.6098,24.225,24.225,24.225,24.225,24.225

@@ -1,0 +1,23 @@
+{
+    "mode": "DEMONSTRATION",
+    "model_name": "ecommerce_demo_classifier",
+    "production_version": "1",
+    "staging_version": "2",
+    "baseline_metrics": {
+        "Accuracy": 0.8455551003687014,
+        "Precision": 0.5037593984962406,
+        "Recall": 0.7034120734908137,
+        "F1-score": 0.5870755750273823,
+        "ROC-AUC": 0.8777144968529419
+    },
+    "candidate_metrics": {
+        "Accuracy": 0.8885702580909464,
+        "Precision": 0.6352357320099256,
+        "Recall": 0.6719160104986877,
+        "F1-score": 0.6530612244897959,
+        "ROC-AUC": 0.9041555181815865
+    },
+    "quality_gate_decision": "ACCEPT",
+    "evaluation_rows": 2441,
+    "real_production_changed": false
+}

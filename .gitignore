@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets
+data/
+
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Airflow
+airflow_workspace/
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files and backups
+*.bak
+*.tmp
+*.swp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated files
+catboost_info/

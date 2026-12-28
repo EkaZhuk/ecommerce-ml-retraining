@@ -1,0 +1,24 @@
+MODEL EVALUATION REPORT
+
+Model version: version_2
+Test rows: 2441
+
+Accuracy:  0.8955
+Precision: 0.6560
+Recall:    0.6990
+F1-score:  0.6768
+ROC-AUC:   0.9330
+
+Classification report:
+              precision    recall  f1-score   support
+
+       False       0.94      0.93      0.94      2059
+        True       0.66      0.70      0.68       382
+
+    accuracy                           0.90      2441
+   macro avg       0.80      0.82      0.81      2441
+weighted avg       0.90      0.90      0.90      2441
+
+Confusion matrix:
+[[1919  140]
+ [ 115  267]]

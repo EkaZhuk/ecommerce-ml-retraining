@@ -1,0 +1,56 @@
+{
+    "mode": "OFFLINE_DEMONSTRATION",
+    "evaluation_dataset": "test.csv",
+    "evaluation_rows": 2441,
+    "model_a_version": "1",
+    "model_b_version": "2",
+    "metrics_a": {
+        "Accuracy": 0.8533387955755838,
+        "Precision": 0.5214285714285715,
+        "Recall": 0.7643979057591623,
+        "F1-score": 0.6199575371549894,
+        "ROC-AUC": 0.904293244573053,
+        "Positive prediction rate": 0.2294141745186399,
+        "Average purchase probability": 0.3289747310867195
+    },
+    "metrics_b": {
+        "Accuracy": 0.8947152806226956,
+        "Precision": 0.6550868486352357,
+        "Recall": 0.6910994764397905,
+        "F1-score": 0.6726114649681528,
+        "ROC-AUC": 0.9330286648578963,
+        "Positive prediction rate": 0.16509627201966406,
+        "Average purchase probability": 0.1889713496720971
+    },
+    "confusion_matrix_a": [
+        [
+            1791,
+            268
+        ],
+        [
+            90,
+            292
+        ]
+    ],
+    "confusion_matrix_b": [
+        [
+            1920,
+            139
+        ],
+        [
+            118,
+            264
+        ]
+    ],
+    "statistical_test": "Exact McNemar",
+    "alpha": 0.05,
+    "only_a_correct": 60,
+    "only_b_correct": 161,
+    "p_value": 7.476116657443771e-12,
+    "statistically_significant": true,
+    "observed_dataset_conversion": 0.15649324047521507,
+    "actual_conversion_uplift": null,
+    "decision": "RECOMMEND_FURTHER_AB_TESTING",
+    "promotion_approved": false,
+    "real_production_changed": false
+}

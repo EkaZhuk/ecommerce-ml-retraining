@@ -1,0 +1,14 @@
+{
+    "run_id": "20261228_193723_1a3a7999",
+    "timestamp": "2026-12-28T19:38:04.749100+00:00",
+    "candidate_file": "candidate_model.pkl",
+    "candidate_sha256": "e04d78cef1502dfb39b0a24f829313d3045d83a5b43b366922978b09d19f2e37",
+    "quality_gate_decision": "REJECT",
+    "independent_comparison": false,
+    "registration_approved": false,
+    "registration_status": "BLOCKED",
+    "registered_model_version": null,
+    "production_version": 1,
+    "production_changed": false,
+    "reason": "Candidate does not satisfy registration requirements."
+}
